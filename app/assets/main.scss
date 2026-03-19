@@ -1,0 +1,35 @@
+@use './reset.scss';
+@use './fonts/GreatVibes/GreatVibes.scss';
+@use './fonts/RobotosLab/RobotoSlab.scss';
+@use './abstracts/vars/fonts.scss';
+@import url("https://fonts.googleapis.com/css2?family=Marck+Script&display=swap");
+// Ниже импорты для быстрой проверки других декоративных шрифтов.
+// Просто раскомментируй нужный и поставь ему в `--font-secondary` соответствующее имя в `app/assets/abstracts/vars/fonts.scss`.
+//
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Satisfy&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Allura&display=swap");
+// Миксины и переменные уже подключены глобально через nuxt.config
+
+html{
+  scroll-behavior: smooth;
+  scroll-padding-top: 48px;
+  color: white;
+  @include font(20px, 24px, 400)
+}
+
+#__nuxt{
+  max-height: 100dvh; 
+  height: 100dvh;
+}
+
+.container{
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 0 16px;
+  @include mf-s-breakpoint{
+    padding: 0 64px;
+  }
+}

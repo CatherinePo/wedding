@@ -1,0 +1,49 @@
+@use '../vars/breakPoints' as *;
+
+@mixin l-breakpoint {
+  @media screen and (max-width: $l) {
+    @content;
+  }
+}
+
+@mixin m-breakpoint {
+  @media screen and (max-width: $m) {
+    @content;
+  }
+}
+
+@mixin s-breakpoint {
+  @media screen and (max-width: $s) {
+    @content;
+  }
+}
+
+@mixin xs-breakpoint {
+  @media screen and (max-width: $xs) {
+    @content;
+  }
+}
+
+@mixin mf-l-breakpoint {
+  @media screen and (min-width: $mf-l) {
+    @content;
+  }
+}
+
+@mixin mf-m-breakpoint {
+  @media screen and (min-width: $mf-m) {
+    @content;
+  }
+}
+
+@mixin mf-s-breakpoint {
+  @media screen and (min-width: $mf-s) {
+    @content;
+  }
+}
+
+@mixin mf-xs-breakpoint {
+  @media screen and (min-width: $mf-xs) {
+    @content;
+  }
+}

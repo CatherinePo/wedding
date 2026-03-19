@@ -1,0 +1,29 @@
+@use './breakPoints.scss' as *;
+
+@mixin font(
+  $_fontSize,
+  $_lineHeight,
+  $_fontWeight: 400,
+  $_fontFamily: var(--font-primary),
+  $_letterSpacing: normal
+) {
+  font-weight: $_fontWeight;
+  font-size: $_fontSize;
+  line-height: $_lineHeight;
+  font-family: $_fontFamily;
+  letter-spacing: $_letterSpacing;
+}
+
+@mixin titleFont{
+  @include font(48px, 70px, var(--font-secondary-weight, 500), var(--font-secondary));
+  @include mf-s-breakpoint{
+    @include font(120px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
+  }
+}
+
+@mixin titleFontSmall{
+  @include font(44px, 48px, var(--font-secondary-weight, 500), var(--font-secondary));
+  @include mf-s-breakpoint{
+    @include font(124px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
+  }
+}
