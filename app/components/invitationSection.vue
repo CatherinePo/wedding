@@ -39,7 +39,7 @@ const { currentPage } = storeToRefs(useStore());
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 22px;
+  gap: 18px;
   padding: 16px;
 
   @include mf-s-breakpoint {

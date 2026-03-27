@@ -9,6 +9,7 @@ const isEnvelopeVisible = ref(true)
 const isEnvelopeOpening = ref(false)
 const isStartingMusic = ref(false)
 const isMusicError = ref(false)
+const isClient = ref(false)
 const videoRef = ref<HTMLVideoElement | null>(null)
 const vid2 = ref<HTMLVideoElement | null>(null)
 const audioRef = ref<HTMLAudioElement | null>(null)
@@ -75,6 +76,7 @@ const onSealPress = () => {
 }
 
 onMounted(() => {
+  isClient.value = true
   handleResize()
   window.addEventListener("resize", handleResize)
 
@@ -122,9 +124,7 @@ onUnmounted(() => {
             aria-label="Открыть приглашение"
             @pointerdown.prevent="onSealPress"
           ></button>
-          <p v-if="isMusicError" class="layout__music-hint">
-            Не удалось включить музыку. Нажмите на печать еще раз.
-          </p>
+        
         </div>
       </Transition>
 
@@ -136,7 +136,7 @@ onUnmounted(() => {
       </Transition>
 
       <video
-          v-if="screenWidth > 1024"
+          v-if="isClient && screenWidth > 1024"
           ref="videoRef"
           class="layout__background-video"
           :src="backgroundVideo"
@@ -149,7 +149,7 @@ onUnmounted(() => {
           @loadeddata="handleVideoLoaded"
       ></video>
       <video
-          v-else
+          v-else-if="isClient"
           ref="vid2"
           class="layout__background-video"
           :src="backgroundVideoMob"
@@ -258,7 +258,7 @@ onUnmounted(() => {
     height: 136px;
     border: 0;
     border-radius: 50%;
-    background: transparent url("/icons/heart.png") center / cover no-repeat;
+    background: transparent url("/icons/heart.webp") center / cover no-repeat;
     cursor: pointer;
     transform: translate(-50%, -50%);
     transition: opacity 0.25s ease, transform 2.3s cubic-bezier(0.22, 1, 0.36, 1);

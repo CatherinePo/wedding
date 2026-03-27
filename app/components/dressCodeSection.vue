@@ -6,14 +6,14 @@ import SectionText from "~/components/SectionText.vue";
 const { currentPage } = storeToRefs(useStore());
 
 const imageList = [
-  "/dresscode/002a7ce247243d7c1777b48dfdf21849.png",
-  "/dresscode/3e3bfcca696022afe08fa1b0744422fe.png",
-  "/dresscode/3f1f74ac224ef1abb3c420b060427f61.png",
-  "/dresscode/4c259abb7a68351e9441dbe9a15056f2.png",
-  "/dresscode/66be0420536941b5d6db9693262748eb.png",
-  "/dresscode/6c532781b1ff736b4654b45cab484a2e.png",
-  "/dresscode/752880a6d56fc7cbb087b68b8b04c030.png",
-  "/dresscode/de1ea5518b310763cf76b13be97a3f08.png",
+  "/dresscode/002a7ce247243d7c1777b48dfdf21849.webp",
+  "/dresscode/3e3bfcca696022afe08fa1b0744422fe.webp",
+  "/dresscode/3f1f74ac224ef1abb3c420b060427f61.webp",
+  "/dresscode/4c259abb7a68351e9441dbe9a15056f2.webp",
+  "/dresscode/66be0420536941b5d6db9693262748eb.webp",
+  "/dresscode/6c532781b1ff736b4654b45cab484a2e.webp",
+  "/dresscode/752880a6d56fc7cbb087b68b8b04c030.webp",
+  "/dresscode/de1ea5518b310763cf76b13be97a3f08.webp",
 ];
 </script>
 
@@ -27,7 +27,7 @@ const imageList = [
 
     <SectionText>
       <p>
-        Просим поддержать цветовую гамму вечера в одежде оттенков красного вина.
+        Нам будет приятно, если вы поддержите цветовую гамму вечера в одежде оттенков красного вина.
       </p>
     </SectionText>
 
@@ -123,32 +123,32 @@ const imageList = [
     }
 
     &_1 {
-      background-image: url("/dresscode/colors/1768ab4efd0b554fe79e9e955f7466ee.png");
+      background-image: url("/dresscode/colors/eb7cd69f4f9be8987111d22a0f7ff708.webp");
     }
 
     &_4 {
-      background-image: url("/dresscode/colors/8f2fdb8c36af3189fe2dcc1be7929586.png");
+      background-image: url("/dresscode/colors/8f2fdb8c36af3189fe2dcc1be7929586.webp");
     }
 
     &_2 {
-      background-image: url("/dresscode/colors/7be36187b1816821173b8444736a2e0a.png");
+      background-image: url("/dresscode/colors/23d2225c1d5f995ba53a8ca04f8bf898.webp");
     }
 
     &_5 {
-      background-image: url("/dresscode/colors/9dc4403326aa5249b454b6a1f926885a.png");
+      background-image: url("/dresscode/colors/9dc4403326aa5249b454b6a1f926885a.webp");
     }
 
     &_3 {
-      background-image: url("/dresscode/colors/7caeee3829972d1ee8bcfaf557ce94e5.png");
+      background-image: url("/dresscode/colors/64ace406df1deca2bfab94c3bcea12ed.webp");
     }
 
     // Дополнительные кружки с оставшимися цветами — без сложного наезда
     &_6 {
-      background-image: url("/dresscode/colors/eaa8f203d661945ad39c0201a2313ad4.png");
+      background-image: url("/dresscode/colors/1768ab4efd0b554fe79e9e955f7466ee.webp");
     }
 
     &_7 {
-      background-image: url("/dresscode/colors/eb7cd69f4f9be8987111d22a0f7ff708.png");
+      background-image: url("/dresscode/colors/7be36187b1816821173b8444736a2e0a.webp");
     }
   }
 
@@ -184,35 +184,35 @@ const imageList = [
     }
 
     &[data-index="1"] {
-      background-image: url("/dresscode/002a7ce247243d7c1777b48dfdf21849.png");
+      background-image: url("/dresscode/6c532781b1ff736b4654b45cab484a2e.webp");
     }
 
     &[data-index="2"] {
-      background-image: url("/dresscode/3e3bfcca696022afe08fa1b0744422fe.png");
+      background-image: url("/dresscode/f3f8767286617168bb92faaa99202420.webp");
     }
 
     &[data-index="3"] {
-      background-image: url("/dresscode/3f1f74ac224ef1abb3c420b060427f61.png");
+      background-image: url("/dresscode/3e3bfcca696022afe08fa1b0744422fe.webp");
     }
 
     &[data-index="4"] {
-      background-image: url("/dresscode/4c259abb7a68351e9441dbe9a15056f2.png");
+      background-image: url("/dresscode/4c259abb7a68351e9441dbe9a15056f2.webp");
     }
 
     &[data-index="5"] {
-      background-image: url("/dresscode/66be0420536941b5d6db9693262748eb.png");
+      background-image: url("/dresscode/de1d8e7ad1920e7e18e51ee4353478e7.webp");
     }
 
     &[data-index="6"] {
-      background-image: url("/dresscode/6c532781b1ff736b4654b45cab484a2e.png");
+      background-image: url("/dresscode/b51ec06a072cbdf0764a5604d9055f6a.webp");
     }
 
     &[data-index="7"] {
-      background-image: url("/dresscode/752880a6d56fc7cbb087b68b8b04c030.png");
+      background-image: url("/dresscode/de1ea5518b310763cf76b13be97a3f08.webp");
     }
 
     &[data-index="8"] {
-      background-image: url("/dresscode/de1ea5518b310763cf76b13be97a3f08.png");
+      background-image: url("/dresscode/b8979833bd4dda1fb47708fd9003f175.webp");
     }
   }
 }

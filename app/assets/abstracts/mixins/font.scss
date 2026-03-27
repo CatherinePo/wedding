@@ -15,15 +15,15 @@
 }
 
 @mixin titleFont{
-  @include font(48px, 70px, var(--font-secondary-weight, 500), var(--font-secondary));
+  @include font(46px, 70px, var(--font-secondary-weight, 500), var(--font-secondary));
   @include mf-s-breakpoint{
-    @include font(120px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
+    @include font(118px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
   }
 }
 
 @mixin titleFontSmall{
-  @include font(44px, 48px, var(--font-secondary-weight, 500), var(--font-secondary));
+  @include font(42px, 48px, var(--font-secondary-weight, 500), var(--font-secondary));
   @include mf-s-breakpoint{
-    @include font(124px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
+    @include font(122px, 124px, var(--font-secondary-weight, 500), var(--font-secondary));
   }
 }

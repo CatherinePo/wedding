@@ -169,9 +169,9 @@ onUnmounted(() => {
   }
 
   &__map {
-    margin-top: 16px;
+    margin: 16px 0;
     width: 100%;
-    height: 330px;
+    height: 260px;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);

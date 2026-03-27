@@ -12,6 +12,11 @@ export default defineNuxtConfig({
 
   nitro: {
     preset: 'github-pages',
+    prerender: {
+      crawlLinks: false,
+      routes: ['/', '/200.html', '/404.html'],
+      failOnError: false,
+    },
   },
 
   modules: [
