@@ -2,6 +2,12 @@
 import useStore from "~/store";
 import {storeToRefs} from "pinia";
 
+const props = withDefaults(defineProps<{
+  page?: number
+}>(), {
+  page: 7
+})
+
 const { currentPage } = storeToRefs(useStore())
 
 // Целевая дата: 15 августа 2026, 15:00
@@ -43,7 +49,7 @@ onMounted(() => {
  <div class="timer">
    <span>
    <AnimatedTitle 
-    :show="currentPage === 7" 
+    :show="currentPage === props.page" 
      class="timer__title"
      text="Увидимся с вами через:"
    />
@@ -69,6 +75,18 @@ onMounted(() => {
        <div class="timer__label">Секунд</div>
      </div>
    </div>
+   <span>
+   <AnimatedTitle 
+    :show="currentPage === props.page" 
+     class="timer__title"
+     text="С любовью,"
+   />
+   <AnimatedTitle 
+    :show="currentPage === props.page" 
+     class="timer__title"
+     text="Даниил и Екатерина!"
+   />
+   </span>
  </div>
 </template>
 <style lang="scss" scoped>
@@ -77,16 +95,21 @@ onMounted(() => {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 32px;
+  gap: 24px;
   padding: 16px;
   @include mf-s-breakpoint {
-    gap: 48px;
+    gap: 24px;
     padding: 32px;
   }
 
   &__title{
     @include titleFont();
+    font-size: 28px;
+    line-height: 34px;
     text-align: center;
+    @include mf-s-breakpoint {
+      font-size: 44px;
+    }
   }
 
   &__content {

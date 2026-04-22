@@ -2,6 +2,7 @@
 import { storeToRefs } from "pinia";
 import useStore from "~/store";
 import SectionText from "~/components/SectionText.vue";
+import TimerSection from "~/components/timerSection.vue";
 
 const { currentPage } = storeToRefs(useStore());
 </script>
@@ -24,6 +25,8 @@ const { currentPage } = storeToRefs(useStore());
         подарить нам бутылочку вина для нашей семейной винотеки.
       </p>
     </SectionText>
+
+    <TimerSection :page="6" />
   </div>
 </template>
 

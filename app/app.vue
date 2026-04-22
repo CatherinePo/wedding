@@ -2,7 +2,6 @@
 import BaseLayout from "~/components/baseLayout.vue";
 import CalendarSection from "~/components/calendarSection.vue";
 import HeroSection from "~/components/heroSection.vue";
-import TimerSection from "~/components/timerSection.vue";
 import InvitationSection from "~/components/invitationSection.vue";
 import LocationSection from "~/components/locationSection.vue";
 import DressCodeSection from "~/components/dressCodeSection.vue";
@@ -18,10 +17,9 @@ const sec4 = useTemplateRef('sec4')
 const sec5 = useTemplateRef('sec5')
 const sec6 = useTemplateRef('sec6')
 const sec7 = useTemplateRef('sec7')
-const sec8 = useTemplateRef('sec8')
 
 const { currentPage } = storeToRefs(useStore())
-const sections = [sec1, sec2, sec3, sec4, sec5, sec6, sec7, sec8]
+const sections = [sec1, sec2, sec3, sec4, sec5, sec6, sec7]
 const previousPage = ref(0)
 const scrollDirection = ref<'forward' | 'backward'>('forward')
 
@@ -203,10 +201,6 @@ onUnmounted(() => {
     />
     <WishesSection 
       ref="sec7" 
-      :class="['stack']"
-    />
-    <TimerSection 
-      ref="sec8" 
       :class="['stack']"
     />
   </BaseLayout>
