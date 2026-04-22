@@ -142,7 +142,12 @@ onUnmounted(() => {
       target="_blank"
       rel="noopener noreferrer"
     >
-      Проложить маршрут
+      <img
+        class="location__icon"
+        src="/@fs/home/catherine/Загрузки/location-pin-svgrepo-com.svg"
+        alt=""
+      >
+      <span>Проложить маршрут</span>
     </a>
     </div>
 
@@ -183,7 +188,9 @@ onUnmounted(() => {
 
   &__route-link {
     margin-top: 16px;
-    @include font(16px, 20px, 500);
+    @include font(18px, 24px, 500);
+    display: inline-flex;
+    align-items: center;
     color: #ffffff;
     text-decoration: underline;
     text-underline-offset: 4px;
@@ -194,14 +201,23 @@ onUnmounted(() => {
     }
   }
 
+  &__icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    filter: brightness(0) invert(1);
+    flex-shrink: 0;
+  }
+
   :deep(.location-marker) {
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background-color: #ff4d6d;
-    border: 3px solid #ffffff;
-    box-shadow: 0 0 12px rgba(255, 77, 109, 0.8);
-    transform: translate(-50%, -50%);
+    width: 34px;
+    height: 30px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath fill='%23ac1524' stroke='%23ffffff' stroke-width='2' d='M23.6,0c-3,0-5.8,1.4-7.6,3.8C14.2,1.4,11.4,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.5,16,20.6,16,20.6s16-11.1,16-20.6 C32,3.8,28.2,0,23.6,0z'/%3E%3C/svg%3E");
+  
+    transform: translate(-50%, -85%);
   }
 }
 

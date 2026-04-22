@@ -107,6 +107,7 @@ const getTooltipText = (day: number) => {
   position: relative;
   @include mf-s-breakpoint {
     gap: 32px;
+    max-width: 420px;
   }
 
   &__month {

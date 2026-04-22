@@ -170,24 +170,37 @@ onMounted(() => {
   }
 
   &_highlighted {
-    background-color: rgba(255, 255, 255, 0.2);
-    color: white;
-    font-weight: 600;
-    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #9b1024;
+    font-weight: 700;
+  }
+
+  &_highlighted::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 42px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'%3E%3Cpath fill='%23ffffff' d='M23.6,0c-3,0-5.8,1.4-7.6,3.8C14.2,1.4,11.4,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.5,16,20.6,16,20.6s16-11.1,16-20.6 C32,3.8,28.2,0,23.6,0z'/%3E%3C/svg%3E");
+    z-index: 0;
     @include mf-s-breakpoint {
-      border-width: 2px;
-      transform: scale(1.05);
+      width: 50px;
+      height: 46px;
     }
   }
 
+  &_highlighted .calendar-day__text {
+    color: #9b1024;
+    font-weight: 700;
+  }
+
   &_active {
-    background-color: rgba(220, 20, 60, 0.3);
-    color: #ff69b4;
-    font-weight: 600;
-    border: 2px solid #ff69b4;
-    box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
     @include mf-s-breakpoint {
-      transform: scale(1.1);
+      transform: scale(1.06);
     }
   }
 
