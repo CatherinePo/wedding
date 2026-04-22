@@ -16,7 +16,14 @@ const { currentPage } = storeToRefs(useStore());
 
     <div class="schedule__items">
       <div class="schedule__item">
-        <div class="schedule__time">15:00</div>
+        <div class="schedule__time-block">
+          <div class="schedule__time">15:00</div>
+          <img
+            class="schedule__icon"
+            src="/@fs/home/catherine/Загрузки/champagne-bottle-uncork-svgrepo-com.svg"
+            alt=""
+          >
+        </div>
         <div class="schedule__info">
           <div class="schedule__subtitle">Сбор гостей</div>
           <SectionText>
@@ -28,7 +35,14 @@ const { currentPage } = storeToRefs(useStore());
       </div>
 
       <div class="schedule__item">
-        <div class="schedule__time">16:00</div>
+        <div class="schedule__time-block">
+          <div class="schedule__time">16:00</div>
+          <img
+            class="schedule__icon"
+            src="/@fs/home/catherine/Загрузки/wedding-rings-svgrepo-com.svg"
+            alt=""
+          >
+        </div>
         <div class="schedule__info">
           <div class="schedule__subtitle">Церемония</div>
           <SectionText>
@@ -40,7 +54,14 @@ const { currentPage } = storeToRefs(useStore());
       </div>
 
       <div class="schedule__item">
-        <div class="schedule__time">17:00</div>
+        <div class="schedule__time-block">
+          <div class="schedule__time">17:00</div>
+          <img
+            class="schedule__icon"
+            src="/@fs/home/catherine/Загрузки/wedding-cake-svgrepo-com.svg"
+            alt=""
+          >
+        </div>
         <div class="schedule__info">
           <div class="schedule__subtitle">Начало банкета</div>
           <SectionText>
@@ -88,7 +109,8 @@ const { currentPage } = storeToRefs(useStore());
   &__item {
     display: flex;
     gap: 16px;
-    align-items: flex-start;
+    align-items: stretch;
+    
 
     @include mf-s-breakpoint {
       gap: 24px;
@@ -97,11 +119,20 @@ const { currentPage } = storeToRefs(useStore());
 
   &__time {
     @include font(20px, 24px, 600);
-    min-width: 72px;
     text-align: right;
 
     @include mf-s-breakpoint {
       @include font(24px, 28px, 600);
+    }
+  }
+
+  &__time-block {
+    min-width: 72px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+    @include mf-s-breakpoint {
       min-width: 96px;
     }
   }
@@ -133,6 +164,22 @@ const { currentPage } = storeToRefs(useStore());
 
   :deep(.section-text p) {
     text-align: left;
+  }
+
+  &__icon {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+    @include mf-s-breakpoint {
+      width: 52px;
+      height: 52px;
+      transform: translate(-50%, calc(-50% + 20px));
+    }
   }
 }
 </style>
